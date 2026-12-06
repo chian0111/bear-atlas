@@ -4464,5 +4464,61 @@
   "supper.income": {
     "zh-TW": "自己的兩根收成可獲得",
     "en": "Your two carrots earn"
+  },
+  "plaza.title": {
+    "zh-TW": "廣場正在過日子",
+    "en": "Life in the plaza"
+  },
+  "plaza.hint": {
+    "zh-TW": "Clara、Nora 和 Camille 正在樹蔭小路散步。可以停下來看看，或點居民認識他們。",
+    "en": "Clara, Nora and Camille are spending time along the shaded path. Linger, or select a resident to meet them."
+  },
+  "plaza.walking": {
+    "zh-TW": "散步",
+    "en": "Walking"
+  },
+  "plaza.reading": {
+    "zh-TW": "看書",
+    "en": "Reading"
+  },
+  "plaza.drinking": {
+    "zh-TW": "喝飲料",
+    "en": "Having a drink"
+  },
+  "plaza.watching": {
+    "zh-TW": "看風景",
+    "en": "Watching the world"
+  },
+  "plaza.resting": {
+    "zh-TW": "休息",
+    "en": "Resting"
+  },
+  "plaza.morning": {
+    "zh-TW": "早晨",
+    "en": "Morning"
+  },
+  "plaza.afternoon": {
+    "zh-TW": "午後",
+    "en": "Afternoon"
+  },
+  "plaza.evening": {
+    "zh-TW": "傍晚",
+    "en": "Evening"
+  },
+  "plaza.night": {
+    "zh-TW": "深夜",
+    "en": "Night"
+  },
+  "plaza.pause": {
+    "zh-TW": "暫停動態",
+    "en": "Pause motion"
+  },
+  "plaza.resume": {
+    "zh-TW": "繼續動態",
+    "en": "Resume motion"
+  },
+  "plaza.fallback": {
+    "zh-TW": "居民目前的活動如圖所示。重新整理可查看新的時段。",
+    "en": "Residents are shown at their current activity. Refresh to see the current period."
   }
 }

@@ -798,3 +798,14 @@ for(const who of ['',friend]){const before=sql.prepare('SELECT count(*) n FROM i
 console.log('V86.3 guest/member open house, return stop, no premature interactions and unchanged identity count passed.');
 for(let district=0;district<harborNeighbors.length;district++)for(let slot=0;slot<harborNeighbors[district].length;slot++){const response=await get('/islands/neighbors/'+district+'-'+slot,friend);assert.equal(response.status,200);}
 if(process.env.I18N_AUDIT_REPORT){const report=i18nAudit.report();writeFileSync(process.env.I18N_AUDIT_REPORT,JSON.stringify(report,null,2)+'\n');console.log('I18N audit: '+report.htmlRoutes+' HTML routes; '+report.missing.length+' incomplete source strings.');assert.equal(report.missing.length,0,'Untranslated built-in strings; inspect the report.');}
+
+// V102 plaza is a display projection of canonical residents, never a new account store.
+{
+ const passportsBefore=sql.prepare('SELECT count(*) n FROM island_passports').get().n;
+ const square102=await(await get('/dock/square',friend)).text();
+ for(const id of ['0-0','1-3','2-0'])assert.ok(square102.includes('data-plaza-resident="'+id+'"'));
+ assert.equal((square102.match(/data-living-plaza /g)||[]).length,1);
+ assert.match(square102,/id="noticeboard"/);assert.match(square102,/id="meetups"/);
+ const script102=await get('/living-plaza.js?v=v102-p1');assert.equal(script102.status,200);assert.match(script102.headers.get('Content-Type'),/javascript/);const scriptText102=await script102.text();assert.doesNotThrow(()=>new Function(scriptText102));
+ assert.equal(sql.prepare('SELECT count(*) n FROM island_passports').get().n,passportsBefore);
+}

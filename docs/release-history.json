@@ -846,6 +846,13 @@
       "commit": "7fda50108ac67ea48d69a8eb216007cd69bf2fb8",
       "deployment_id": "appgdep_6b019fabf39c8191a659311529843964",
       "archive_sha256": "sha256:2f09169885e0b400ea03b7c3841ebf71f1f8ffdb69e26eb17d9bcdd2f5f41d53"
+    },
+    {
+      "version": 121,
+      "version_id": "appgprj_6af26b560248819190b1dc4fdcf765b2~appgver_439cb80239b081919b2a6ed1dd8a79b8",
+      "commit": "91e467b4fe2a0724ed3c890e59f284a4cbafe081",
+      "deployment_id": "appgdep_6b15331a4124819185cbbe004b1b702d",
+      "archive_sha256": "sha256:609d44273536662488fa969671c3284bf5f21647adb4c1c576c53feea64ff3b8"
     }
   ],
   "candidates": [
@@ -909,6 +916,17 @@
       "report": "docs/V94-ACCEPTANCE.md",
       "physical_iphone": "not-tested",
       "private_beta": "not-run"
+    },
+    {
+      "release": "V102",
+      "status": "phase0-phase1-deployed-physical-device-acceptance-pending",
+      "report": "docs/V102-ACCEPTANCE.md",
+      "branch": "feature/v102-living-plaza",
+      "baseline": "8c898fa3a8c26ea7b89d77d600c09ff3174ee326",
+      "platform_version": 121,
+      "runtime_commit": "91e467b4fe2a0724ed3c890e59f284a4cbafe081",
+      "deployment_id": "appgdep_6b15331a4124819185cbbe004b1b702d",
+      "github_implementation_commit": "ab54e882d349f082ed21f44072676df99da45548"
     }
   ],
   "releases": [
