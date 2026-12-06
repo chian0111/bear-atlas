@@ -909,6 +909,13 @@
       "report": "docs/V94-ACCEPTANCE.md",
       "physical_iphone": "not-tested",
       "private_beta": "not-run"
+    },
+    {
+      "release": "V102",
+      "status": "phase0-phase1-validated-publication-pending",
+      "report": "docs/V102-ACCEPTANCE.md",
+      "branch": "feature/v102-living-plaza",
+      "baseline": "8c898fa3a8c26ea7b89d77d600c09ff3174ee326"
     }
   ],
   "releases": [

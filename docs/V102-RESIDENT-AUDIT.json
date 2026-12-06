@@ -1,0 +1,394 @@
+[
+  {
+    "id": "0-0",
+    "name": "Clara",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 2,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "0-1",
+    "name": "Owen",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 4,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "0-2",
+    "name": "Mina",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 1,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "0-3",
+    "name": "Hugo",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 5,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "0-4",
+    "name": "Emi",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 0,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "0-5",
+    "name": "Felix",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 4,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "1-0",
+    "name": "Jules",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 4,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "1-1",
+    "name": "Amara",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 0,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "1-2",
+    "name": "Elliot",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 2,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "1-3",
+    "name": "Nora",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 3,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "1-4",
+    "name": "Priya",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 5,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "1-5",
+    "name": "Adrian",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 1,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "2-0",
+    "name": "Camille",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 3,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "2-1",
+    "name": "Ravi",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 5,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "2-2",
+    "name": "Lina",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 0,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "2-3",
+    "name": "Theo",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 2,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "2-4",
+    "name": "Inès",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 4,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "2-5",
+    "name": "Mika",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 1,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "3-0",
+    "name": "Mei",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 1,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "3-1",
+    "name": "Sofia",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 3,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "3-2",
+    "name": "Noah",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 4,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "3-3",
+    "name": "Leïla",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 0,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "3-4",
+    "name": "Hana",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 4,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "3-5",
+    "name": "Luc",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 5,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "3-6",
+    "name": "Saanvi",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 2,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "4-0",
+    "name": "Yuna",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 5,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "4-1",
+    "name": "Isa",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 1,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "4-2",
+    "name": "Sam",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 4,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "4-3",
+    "name": "Elena",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 2,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "4-4",
+    "name": "Nikhil",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 3,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "4-5",
+    "name": "Tess",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 0,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "5-0",
+    "name": "Alma",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 2,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "5-1",
+    "name": "Kai",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 5,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "5-2",
+    "name": "Freya",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 3,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "5-3",
+    "name": "Ren",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 0,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "5-4",
+    "name": "Liv",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 4,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "5-5",
+    "name": "Gabriel",
+    "species": "bear",
+    "fur": "cocoa",
+    "wardrobe": 1,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "6-0",
+    "name": "Inez",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 0,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "6-1",
+    "name": "Leo",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 2,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "6-2",
+    "name": "Anya",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 4,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "6-3",
+    "name": "Dario",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 1,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "6-4",
+    "name": "Jun",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 3,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "6-5",
+    "name": "Nadia",
+    "species": "bear",
+    "fur": "honey",
+    "wardrobe": 5,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "7-0",
+    "name": "Chloé",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 1,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "7-1",
+    "name": "Mateo",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 5,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "7-2",
+    "name": "Aya",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 3,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "7-3",
+    "name": "Milo",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 2,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "7-4",
+    "name": "Ari",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 4,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  },
+  {
+    "id": "7-5",
+    "name": "Bea",
+    "species": "bear",
+    "fur": "mist",
+    "wardrobe": 0,
+    "activitySource": "Existing harbor/map assignments; plaza override only for 0-0, 1-3, 2-0"
+  }
+]

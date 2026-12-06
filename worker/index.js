@@ -1,3 +1,4 @@
+import {plazaResidents,plazaRoad,plazaPose,plazaMarkup,plazaClient,plazaWords} from './living-plaza.js';
 import {supperRoute,supperMemory,supperClient} from './hugo-supper.js';
 import {livingProducts} from './living-catalog.js';
 import {characterRoute,livingProfile,livingDress,livingSpecies,livingActivity,livingReady,livingT,characterLivingClient,livingHarbor} from './character-living.js';
@@ -48,6 +49,7 @@ function resortIdea(){const island=resortArtwork({tree:isoTree,house:isoHouse}).
 
 
 export default {async fetch(request,env){
+ if(new URL(request.url).pathname==='/living-plaza.js')return new Response('const plazaRoad='+plazaRoad.toString()+';('+plazaClient.toString()+')('+JSON.stringify(plazaResidents)+','+plazaPose.toString()+','+islandSecretClock.toString()+','+JSON.stringify(plazaWords)+');',{headers:{'Content-Type':'text/javascript; charset=utf-8','Cache-Control':'public, max-age=3600'}});
  const path=new URL(request.url).pathname;
  if(path==='/hugo-supper.js'&&request.method==='GET')return new Response('('+supperClient.toString()+')();',{headers:{'Content-Type':'text/javascript; charset=utf-8','Cache-Control':'no-store'}});
  if(path==='/character-life.js'&&request.method==='GET')return new Response('('+characterLivingClient.toString()+')();',{headers:{'Content-Type':'text/javascript; charset=utf-8','Cache-Control':'no-store'}});
@@ -1658,7 +1660,7 @@ async function islandSquare(request,db,url,visitor,profile){
   '<p>認識島上的熊熊，找一團想去的活動。</p><nav class="sq-nav" aria-label="廣場導覽">'+
   '<a href="/world?at=1">← 回渡假村</a><a href="#meetups">找活動</a><a href="/dock/square?view=joined#meetups">我的揪團</a><a href="#new-meetup">＋ 我要開團</a></nav>'+
   '</header>'+
-  (error?dockError(error):'')+'<div class="sq-layout">'+meetups+residents+'</div><details class="sq-stroll"><summary>到廣場散步</summary>'+worldScene(true,memberAvatar(profile,true))+'</details>'+
+  (error?dockError(error):'')+plazaMarkup(isoArtwork(true),plazaResidents.map(r=>{const [d,n]=r.id.split('-').map(Number),person=harborNeighbors[d][n];return {name:person[0],portrait:neighborAvatar(d,n,person[2])};}),Date.now(),islandSecretClock())+'<div class="sq-layout">'+meetups+residents+'</div><details class="sq-stroll"><summary>到廣場散步</summary>'+worldScene(true,memberAvatar(profile,true))+'</details>'+
   '<section class="sq-section sq-more" aria-label="布告欄與本週小任務"><section id="noticeboard" class="dock-section"><h2>島民布告欄</h2>'+(board?'<ul class="dock-greetings">'+board+'</ul>':'<p>還沒有人打招呼。可以從你開始。</p>')+
   '<form method="post"><label>選一句招呼<select name="option">'+options+'</select></label><small>發佈後，你的熊熊和暱稱會顯示給已登島的島民。你可以隨時撤下。</small><button name="action" value="greet" type="submit">'+(ownGreeting?'更新招呼':'發佈招呼')+'</button></form>'+
   greetingEditor(customOwn,'square')+
