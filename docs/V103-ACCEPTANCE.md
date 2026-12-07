@@ -1,0 +1,23 @@
+# V103 — Bear Jobs Phase 0/1
+
+Phase0 audit: V103-AUDIT.md. Development branch feature/v103-bear-jobs, base afe3f5f, audit commit3f353ab. Scope: only barista; post carrier, baker, craftsperson, florist, librarian and richer autonomous routines remain roadmap. Existing V102 square display schedules are unchanged.
+
+## Experience and persistence
+Existing cafe /dock/career links to /dock/career/work; no new main menu or building. Three canonical regulars order the cafe's existing hot coffee, herbal tea and cocoa. Choose drink and preparation (pour/steep/whisk), then serve. Wrong choices are retryable with no penalty. Delivered residents have named dialogue and a small sip reaction; reduced-motion disables it. This is a per-player cafe encounter, not global NPC simulation. Prepare/serve state persists across leaving/reload. Cancel ends the shift with no pay; stale forms cannot resume it. Three serves automatically settle one12-coin wage into the existing wallet and ledger. At most three completed shifts per rolling24h, no countdown or attendance penalty. Original self-service cafe, shop and NPC chat remain available.
+
+Existing adventure action rows store namespaced revision-guarded state and server-issued30min action tokens; there is no schema migration or new dependency. A single active shift/account and compare-and-swap inside D1.batch guard concurrent requests. The receipt's unique operation_id is barista:<server shift UUID>. A duplicate ledger insert aborts the entire transaction, protecting wage/XP even from simultaneous token replay. Cancel/serve races settle only one state revision. Wallet overflow rolls back completion, wage, receipt and XP together. Token POSTs use existing origin/body-size/field checks and identity; client-supplied wages/extra fields are rejected.
+
+The unique wage ledger row records one player service event as JSON (service, shift, source, completedOrders, wage, version, countedInIndices:false). It is a transfer, not added sales, inventory output or GDP. BBI/BCPI modules and formulas are unchanged. Existing species XP earns Knowledge3 and Wealth1 with its existing20/day cap. If legacy XP tables are absent, wages still work without creating XP tables. Existing passports, inventory and styles are untouched.
+
+## Validation and limits
+Passed source and built Worker job integration: full3-order flow, wrong choices, no early wages, stale competing forms, same-token concurrent replay, owner isolation, CSRF, forged wages, expiry, pause/resume, cancellation, rolling24h quota, unique receipts, ledger labels, species XP, optional legacy storage, wallet-overflow rollback/retry, unchanged identity/inventory and untouched index snapshots. Bilingual route audit found no missing keys.
+
+Passed original bear-world, collection, garden, V100 character-living, V101 supper, i18n, plaza, task return, economy engine, observatory and ESM artifact checks. Browser: isolated Chromium fixture account completed all three drink orders;12-coin wallet increase, English/Traditional Chinese live switch and390px-constrained main container inspected. This was desktop Chromium with constrained content, not physical mobile or touch emulation. Preview uses only in-memory synthetic fixtures; no production player was created or modified.
+
+Not performed: actual iPhone/Android touch, Safari, slow-network interruptions, production D1 concurrent-load exercise, physical-device reduced-motion, real-player enjoyment, timed average session/income telemetry.2–3min is an estimate, not measured player time. SQL tests emulate D1.batch transaction semantics using SQLite. Host/native deployment verification is recorded after publication.
+
+## Rollback
+Redeploy platform121 saved version appgprj_6af26b560248819190b1dc4fdcf765b2~appgver_439cb80239b081919b2a6ed1dd8a79b8 (runtime91e467b4fe2a0724ed3c890e59f284a4cbafe081). Local rollback/v103-before-jobs holds afe3f5f. No schema reversal, asset reset or deletion; new jobs rows remain inert. GitHub main began at older V101; preserve full current Sites source and restorable original history rather than dropping V102.
+
+## Verified publication
+Product V103 / platform122 deployed successfully2026-12-07 10:59 Asia/Taipei. Runtime72ada11745e849ec488b6cf0878ddd0cbd15226b; saved version appgprj_6af26b560248819190b1dc4fdcf765b2~appgver_1d47295cb8c081918f9500ea5bc38091; deployment appgdep_6b1620ef4c148191b32245b35f4b66e5 succeeded. Archive sha256:ebaddaa18d71a09ed6ee8c1fca775171ddd6c463cde63b63645b0fbd791c8a15. Existing public audience and bindings preserved. Native gh authentication is unavailable; GitHub connector source mirroring retains a separate Git commit lineage and a verified restorable Sites-history bundle.

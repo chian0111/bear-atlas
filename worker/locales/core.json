@@ -4464,5 +4464,229 @@
   "supper.income": {
     "zh-TW": "自己的兩根收成可獲得",
     "en": "Your two carrots earn"
+  },
+  "plaza.title": {
+    "zh-TW": "廣場正在過日子",
+    "en": "Life in the plaza"
+  },
+  "plaza.hint": {
+    "zh-TW": "Clara、Nora 和 Camille 正在樹蔭小路散步。可以停下來看看，或點居民認識他們。",
+    "en": "Clara, Nora and Camille are spending time along the shaded path. Linger, or select a resident to meet them."
+  },
+  "plaza.walking": {
+    "zh-TW": "散步",
+    "en": "Walking"
+  },
+  "plaza.reading": {
+    "zh-TW": "看書",
+    "en": "Reading"
+  },
+  "plaza.drinking": {
+    "zh-TW": "喝飲料",
+    "en": "Having a drink"
+  },
+  "plaza.watching": {
+    "zh-TW": "看風景",
+    "en": "Watching the world"
+  },
+  "plaza.resting": {
+    "zh-TW": "休息",
+    "en": "Resting"
+  },
+  "plaza.morning": {
+    "zh-TW": "早晨",
+    "en": "Morning"
+  },
+  "plaza.afternoon": {
+    "zh-TW": "午後",
+    "en": "Afternoon"
+  },
+  "plaza.evening": {
+    "zh-TW": "傍晚",
+    "en": "Evening"
+  },
+  "plaza.night": {
+    "zh-TW": "深夜",
+    "en": "Night"
+  },
+  "plaza.pause": {
+    "zh-TW": "暫停動態",
+    "en": "Pause motion"
+  },
+  "plaza.resume": {
+    "zh-TW": "繼續動態",
+    "en": "Resume motion"
+  },
+  "plaza.fallback": {
+    "zh-TW": "居民目前的活動如圖所示。重新整理可查看新的時段。",
+    "en": "Residents are shown at their current activity. Refresh to see the current period."
+  },
+  "jobs.title": {
+    "zh-TW": "海邊咖啡館 · 幫忙工作",
+    "en": "Seaside café · Lend a paw"
+  },
+  "jobs.entry": {
+    "zh-TW": "今天想來幫忙嗎？",
+    "en": "Would you like to help today?"
+  },
+  "jobs.intro": {
+    "zh-TW": "Hugo 把三張飲品單放在吧台：「想試試就來，不用趕。想休息，也隨時可以。」",
+    "en": "Hugo leaves three drink orders on the counter. “Join in if you like. Take your time, and rest whenever you wish.”"
+  },
+  "jobs.terms": {
+    "zh-TW": "三張訂單，一班 12 島幣。約 2–3 分鐘，依自己的步調完成；每 24 小時最多領取三班工資。不需材料、不限時、不必每天來。",
+    "en": "Three orders earn 12 coins. Allow about 2–3 minutes at your own pace; at most three paid shifts in any 24 hours. No ingredients, deadline or daily attendance required."
+  },
+  "jobs.start": {
+    "zh-TW": "圍上圍裙，開始幫忙",
+    "en": "Put on an apron and help"
+  },
+  "jobs.progress": {
+    "zh-TW": "已服務的訂單",
+    "en": "Orders served"
+  },
+  "jobs.pay": {
+    "zh-TW": "完成一班的工資",
+    "en": "Wage for a completed shift"
+  },
+  "jobs.coffee": {
+    "zh-TW": "熱咖啡",
+    "en": "Hot coffee"
+  },
+  "jobs.tea": {
+    "zh-TW": "花草茶",
+    "en": "Herbal tea"
+  },
+  "jobs.cocoa": {
+    "zh-TW": "熱可可",
+    "en": "Hot cocoa"
+  },
+  "jobs.brew": {
+    "zh-TW": "手沖咖啡",
+    "en": "Pour over coffee"
+  },
+  "jobs.steep": {
+    "zh-TW": "浸泡茶葉",
+    "en": "Steep the tea"
+  },
+  "jobs.whisk": {
+    "zh-TW": "攪拌可可",
+    "en": "Whisk the cocoa"
+  },
+  "jobs.choose": {
+    "zh-TW": "看看飲品單，再選一杯製作",
+    "en": "Read the order and prepare a drink"
+  },
+  "jobs.method": {
+    "zh-TW": "選擇製作方式",
+    "en": "Choose how to prepare it"
+  },
+  "jobs.prepare": {
+    "zh-TW": "製作這杯飲品",
+    "en": "Prepare this drink"
+  },
+  "jobs.serve": {
+    "zh-TW": "把飲品送到居民桌上",
+    "en": "Bring the drink to the resident"
+  },
+  "jobs.ready": {
+    "zh-TW": "飲品準備好了，送到桌上吧。",
+    "en": "The drink is ready. Bring it to the table."
+  },
+  "jobs.wrong": {
+    "zh-TW": "Hugo 輕輕提醒：「再看看飲品單和製作方式，試一次就好。」沒有扣款或失去進度。",
+    "en": "Hugo gently says, “Have another look at the order and preparation.” Try again; no coins or progress were lost."
+  },
+  "jobs.order": {
+    "zh-TW": "這位居民想要",
+    "en": "This resident would like"
+  },
+  "jobs.thanksCoffee": {
+    "zh-TW": "「謝謝，這杯手沖正好配海風。」居民捧起咖啡，留在桌邊歇一會。",
+    "en": "“Thank you! This pour over goes well with the sea breeze.” The resident takes a sip and rests at the table."
+  },
+  "jobs.thanksTea": {
+    "zh-TW": "「這份香氣，讓下午慢了下來。」居民喝了一口茶，向你微笑。",
+    "en": "“This fragrance makes the afternoon feel slower.” The resident sips the tea and smiles."
+  },
+  "jobs.thanksCocoa": {
+    "zh-TW": "「暖暖的，謝謝你。」居民捧著可可，朝吧台揮揮手。",
+    "en": "“So warm. Thank you.” The resident holds the cocoa and waves to the counter."
+  },
+  "jobs.complete": {
+    "zh-TW": "Hugo 收好圍裙：「今天謝謝你。工資已放進你的錢包，去島上走走吧。」",
+    "en": "Hugo puts the apron away. “Thank you for today. Your wage is in your wallet. Enjoy the island.”"
+  },
+  "jobs.cancel": {
+    "zh-TW": "結束這次幫忙，不領工資",
+    "en": "End this shift without pay"
+  },
+  "jobs.cancelled": {
+    "zh-TW": "已結束這次幫忙，沒有發薪或扣款。Hugo 說：「下次想來，再來就好。」",
+    "en": "The shift ended without wages or charges. Hugo says, “Come back whenever you feel like it.”"
+  },
+  "jobs.leave": {
+    "zh-TW": "先離開，保留進度",
+    "en": "Leave and keep my progress"
+  },
+  "jobs.resume": {
+    "zh-TW": "回吧台繼續幫忙",
+    "en": "Resume at the counter"
+  },
+  "jobs.pause": {
+    "zh-TW": "隨時可以離開；進度保留，也可以免費取消這班。",
+    "en": "Leave whenever you wish. Progress is saved, and cancelling the shift is free."
+  },
+  "jobs.cafe": {
+    "zh-TW": "回咖啡館休息",
+    "en": "Rest at the café"
+  },
+  "jobs.map": {
+    "zh-TW": "回島嶼散步",
+    "en": "Walk around the island"
+  },
+  "jobs.shop": {
+    "zh-TW": "用工資挑一件小物",
+    "en": "Pick a little keepsake"
+  },
+  "jobs.history": {
+    "zh-TW": "我的工作紀錄與收據",
+    "en": "My shifts and receipts"
+  },
+  "jobs.empty": {
+    "zh-TW": "還沒有完成的工作。今天想休息也很好。",
+    "en": "No completed shifts yet. Resting today is a good choice too."
+  },
+  "jobs.receipt": {
+    "zh-TW": "已入帳島幣",
+    "en": "Coins credited"
+  },
+  "jobs.limit": {
+    "zh-TW": "最近 24 小時已完成三班，今天可以安心休息。工資名額會隨完成時間逐班恢復。",
+    "en": "Three shifts completed in the last 24 hours. Enjoy a rest; paid shifts become available as each completion leaves the window."
+  },
+  "jobs.login": {
+    "zh-TW": "登入島民證，保存工作與工資",
+    "en": "Sign in with your passport to save work and wages"
+  },
+  "jobs.invalid": {
+    "zh-TW": "操作已更新或失效，請回吧台重試。既有資產與進度保留。",
+    "en": "This action changed or expired. Return to the counter and try again. Your assets and progress are preserved."
+  },
+  "jobs.unavailable": {
+    "zh-TW": "吧台暫時無法接單，原本的咖啡館仍可休息。",
+    "en": "The counter is temporarily unavailable. You can still rest at the café."
+  },
+  "jobs.knowledge": {
+    "zh-TW": "知識經驗依原有每日上限記錄。",
+    "en": "Knowledge experience follows the existing daily cap."
+  },
+  "jobs.job_incomeAction": {
+    "zh-TW": "咖啡師工資",
+    "en": "Barista wage"
+  },
+  "collection.job_incomeAction": {
+    "zh-TW": "咖啡師工資",
+    "en": "Barista wage"
   }
 }
