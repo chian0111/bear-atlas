@@ -1,3 +1,4 @@
+import {cafeMarkup,cafeT,cafeWords} from './living-cafe.js';
 import {livingSpecies} from './character-living.js';
 export const jobsConfig=Object.freeze({version:'barista-1',wage:12,orders:3,limit:3,window:86400000});
 export const jobsOrders=[{npc:'0-1',drink:'coffee',method:'brew'},{npc:'0-2',drink:'tea',method:'steep'},{npc:'0-4',drink:'cocoa',method:'whisk'}];
@@ -77,8 +78,12 @@ export async function jobsRoute(request,env,url,ctx){
  const form=async(kind,label,extra='')=>'<form method="post" action="/dock/career/work"><input type="hidden" name="action" value="'+kind+'"><input type="hidden" name="token" value="'+await jobsIssue(db,key,kind,state?.revision||0,now)+'">'+extra+'<button>'+jobsT(label)+'</button></form>';
  const order=jobsOrders[Math.min(state?.served||0,2)],last=state?.served?jobsOrders[state.served-1]:null;
  const person=resident(active?order.npc:last?.npc||jobsOrders[0].npc);
- let body=jobsT('intro','p')+jobsT('terms','p')+'<div class="jobs-scene">'+scene+'<span class="jobs-person jobs-hugo">'+hugo+'</span><span class="jobs-person jobs-player">'+player+'</span><span class="jobs-person">'+person.portrait+'</span>'+((state?.prepared||state?.status==='completed')?'<span class="jobs-drink" aria-hidden="true">'+((state?.prepared?order:last).drink==='tea'?'🍵':'☕')+'</span>':'')+'</div><section class="jobs-counter" id="jobs-counter">';
+ let body=(active&&state.served===0?'<details><summary>'+jobsT('pay')+'</summary>'+jobsT('intro','p')+jobsT('terms','p')+'</details>':jobsT('intro','p')+jobsT('terms','p'))+'<div class="jobs-scene">'+scene+'<span class="jobs-person jobs-hugo">'+hugo+'</span><span class="jobs-person jobs-player">'+player+'</span><span class="jobs-person">'+person.portrait+'</span>'+((state?.prepared||state?.status==='completed')?'<span class="jobs-drink" aria-hidden="true">'+((state?.prepared?order:last).drink==='tea'?'🍵':'☕')+'</span>':'')+'</div><section class="jobs-counter" id="jobs-counter">';
  if(wrong)body+='<p class="jobs-note" role="alert">'+jobsT('wrong')+'</p>';
+ if(active&&state.served===0){
+  const config={id:state.id,revision:state.revision,prepared:state.prepared,words:cafeWords,prepareToken:state.prepared?null:await jobsIssue(db,key,'prepare',state.revision,now),serveToken:await jobsIssue(db,key,'serve',state.revision+(state.prepared?0:1),now)};
+  body+=cafeMarkup(player,resident('0-1').portrait,config,ctx.phase||'afternoon')+'<details data-cafe-fallback><summary>'+cafeT('simple')+'</summary>';
+ }
  if(active){
   body+='<p>'+jobsT('progress')+' '+state.served+' / 3</p><progress max="3" value="'+state.served+'">'+state.served+'/3</progress><p>'+jobsT('pay')+' '+state.wage+'</p>';
   if(last){const served=resident(last.npc);body+='<div class="jobs-feedback" role="status"><span class="jobs-sipping" aria-hidden="true">'+served.portrait+'<span>☕</span></span><div><strong translate="no">'+served.name+'</strong>'+jobsT('thanks'+last.drink[0].toUpperCase()+last.drink.slice(1),'p')+'</div></div>';}
@@ -86,6 +91,7 @@ export async function jobsRoute(request,env,url,ctx){
   if(state.prepared)body+=jobsT('ready','p')+await form('serve','serve');
   else body+=await form('prepare','prepare','<label>'+jobsT('choose')+'<select name="drink">'+['coffee','tea','cocoa'].map(k=>'<option value="'+k+'" data-i18n="jobs.'+k+'">'+jobsCopy[k][0]+'</option>').join('')+'</select></label><label>'+jobsT('method')+'<select name="method">'+['brew','steep','whisk'].map(k=>'<option value="'+k+'" data-i18n="jobs.'+k+'">'+jobsCopy[k][0]+'</option>').join('')+'</select></label>');
   body+=jobsT('pause','p')+'<a href="/dock/career">'+jobsT('leave')+'</a><details><summary>'+jobsT('cancel')+'</summary>'+await form('cancel','cancel')+'</details>';
+  if(state.served===0)body+='</details>';
  }else{
   if(state?.status==='completed')body+='<div role="status">'+jobsT('complete','p')+jobsT('thanksCocoa','p')+'<p>'+jobsT('receipt')+' +'+state.wage+'</p><code>'+state.id+'</code></div>';
   if(state?.status==='cancelled')body+='<p role="status">'+jobsT('cancelled')+'</p>';
@@ -95,5 +101,5 @@ export async function jobsRoute(request,env,url,ctx){
  body+='</section><details><summary>'+jobsT('history')+'</summary>';
  const records=(await db.prepare("SELECT operation_id,coin_delta,happened_at FROM island_collection_ledger WHERE visitor_key=? AND kind='job_income' ORDER BY happened_at DESC,operation_id LIMIT 20").bind(key).all()).results;
  body+=records.length?records.map(r=>'<article class="jobs-note"><p>'+jobsT('receipt')+' +'+r.coin_delta+'</p><time>'+new Date(r.happened_at+28800000).toISOString().slice(0,16).replace('T',' ')+' Asia/Taipei</time><code>'+r.operation_id+'</code></article>').join(''):jobsT('empty','p');
- return render(body+'</details>',wrong?422:200);
+ return render(body+'</details><script type="application/json" data-jobs-state>'+JSON.stringify(state).replaceAll('<','\\u003c')+'</script>',wrong?422:200);
 }

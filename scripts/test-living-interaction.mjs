@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';
+import {livingMotion,livingClearRoute} from '../worker/living-interaction.js';
+import {cafeGeometry,cafeModel,cafeWords,cafeMarkup} from '../worker/living-cafe.js';
+import {nomadSeats,nomadLivingModel} from '../worker/nomad-living.js';
+import {i18nCatalog} from '../worker/i18n-catalog.js';
+for(const points of [cafeGeometry.approach,[cafeGeometry.work,...cafeGeometry.delivery]])assert.ok(livingClearRoute(points,cafeGeometry.obstacles));
+assert.ok(!livingClearRoute([[0,0],[-2,0]],cafeGeometry.obstacles));
+for(const seat of nomadSeats)assert.ok(livingClearRoute(seat.route,nomadLivingModel().obstacles,.22),seat.id);
+let queue=new Map(),serial=0,positions=[],arrivals=0,now=0;
+const opts={position:[0,0],place:(...p)=>positions.push(p),arrive:()=>arrivals++,raf:f=>{queue.set(++serial,f);return serial;},caf:id=>queue.delete(id)};
+const mover=livingMotion(opts),advance=ms=>{now+=ms;const callbacks=[...queue.values()];queue.clear();callbacks.forEach(f=>f(now));};
+let promise=mover.travel([[1,0],[1,1]]);for(let i=0;i<20;i++)advance(100);assert.equal(await promise,true);assert.deepEqual(mover.position(),[1,1]);assert.equal(arrivals,1);assert.equal(queue.size,0);
+promise=mover.travel([[4,1]]);advance(100);advance(100);mover.pause();const point=mover.position();advance(9000);assert.deepEqual(mover.position(),point);mover.resume();for(let i=0;i<20;i++)advance(100);assert.equal(await promise,true);
+promise=mover.travel([[4,4]]);advance(50);mover.cancel();assert.equal(await promise,false);assert.equal(queue.size,0);
+promise=mover.travel([[3,3]]);const second=mover.travel([[2,2]]);assert.equal(await promise,false);for(let i=0;i<20;i++)advance(100);assert.equal(await second,true);
+const quiet=livingMotion({...opts,reduced:()=>true});assert.equal(await quiet.travel([[2,2]]),true);assert.deepEqual(quiet.position(),[2,2]);
+const blocked=livingMotion({...opts,validate:()=>false});assert.equal(await blocked.travel([[2,2]]),false);assert.equal(queue.size,0);
+assert.equal(await blocked.travel([[NaN,0]]),false);
+const model=cafeModel();assert.ok(Object.values(model).flat().length<70);
+for(const b of Object.values(model).flat())assert.ok([b.x,b.z,b.w,b.d,b.h,b.y].every(Number.isFinite));
+for(const[k,v]of Object.entries(cafeWords)){assert.equal(i18nCatalog['cafe.'+k].en,v[1]);assert.equal(i18nCatalog['cafe.'+k]['zh-TW'],v[0]);}
+const scene=cafeMarkup('<svg/>','<svg/>',{prepared:false,id:'fixture',revision:1,words:cafeWords});
+assert.equal((scene.match(/data-cafe-player /g)||[]).length,1);assert.equal((scene.match(/data-cafe-npc /g)||[]).length,1);assert.equal((scene.match(/data-cafe-cup data-owner/g)||[]).length,1);assert.match(scene,/data-cafe-do="counter"/);assert.match(scene,/data-cafe-do="machine"/);assert.match(scene,/data-cafe-do="table"/);
+console.log('Shared Nomad/café motion: safe routes, completion, pause/resume, cancellation/replacement, reduced motion, blocked routes; bounded model and bilingual one-cup/one-NPC slice passed.');

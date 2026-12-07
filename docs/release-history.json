@@ -938,6 +938,19 @@
       "runtime_commit": "72ada11745e849ec488b6cf0878ddd0cbd15226b",
       "saved_version": "appgprj_6af26b560248819190b1dc4fdcf765b2~appgver_1d47295cb8c081918f9500ea5bc38091",
       "deployment_id": "appgdep_6b1620ef4c148191b32245b35f4b66e5"
+    },
+    {
+      "release": "V104",
+      "status": "phase0-phase1-deployed-player-device-acceptance-pending",
+      "report": "docs/V104-ACCEPTANCE.md",
+      "branch": "feature/v104-world-depth",
+      "baseline": "3ae9db3e334f053290bb37cb7545515020eab75a",
+      "rollback_platform_version": 122,
+      "platform_version": 123,
+      "runtime_commit": "6721b7e36ade22be930f7b58030e83487a8ea3b5",
+      "saved_version": "appgprj_6af26b560248819190b1dc4fdcf765b2~appgver_892e24d4ef1c81919cf84728b69c0652",
+      "deployment_id": "appgdep_6b162e6e34f0819184c8007c573e94e3",
+      "scope": "Phase0 whole-island audit; Phase1 shared motion and first coffee only"
     }
   ],
   "releases": [
@@ -1178,6 +1191,17 @@
       "deployment_id": "appgdep_6b1620ef4c148191b32245b35f4b66e5",
       "report": "docs/V103-ACCEPTANCE.md",
       "scope": "Phase 0 and Phase 1 only"
+    },
+    {
+      "release": "V104",
+      "status": "phase0-phase1-deployed-player-device-acceptance-pending",
+      "report": "docs/V104-ACCEPTANCE.md",
+      "platform_version": 123,
+      "runtime_commit": "6721b7e36ade22be930f7b58030e83487a8ea3b5",
+      "saved_version": "appgprj_6af26b560248819190b1dc4fdcf765b2~appgver_892e24d4ef1c81919cf84728b69c0652",
+      "deployment_id": "appgdep_6b162e6e34f0819184c8007c573e94e3",
+      "rollback_platform_version": 122,
+      "scope": "Phase0 whole-island audit; Phase1 shared motion and first coffee only"
     }
   ]
 }
