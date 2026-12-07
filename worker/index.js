@@ -1,3 +1,5 @@
+import {livingCafeClient,cafeGeometry} from './living-cafe.js';
+import {livingMotion,livingClearRoute} from './living-interaction.js';
 import {jobsRoute,jobsT} from './bear-jobs.js';
 import {plazaResidents,plazaRoad,plazaPose,plazaMarkup,plazaClient,plazaWords} from './living-plaza.js';
 import {supperRoute,supperMemory,supperClient} from './hugo-supper.js';
@@ -179,8 +181,9 @@ const app={async fetch(request,env){
  if(path==='/economy-actions.js'&&request.method==='GET')return new Response('('+economySubmitClient.toString()+')()',{headers:{'Content-Type':'application/javascript; charset=utf-8','Cache-Control':'public,max-age=3600'}});
  if(path==='/dock/career/work'){
   const key=islanderOf(request),profile=key?await readPassportProfile(env.DB,key):null;
-  try{return await jobsRoute(request,env,url,{key,profile,parse:dockForm,page:(body,status=200)=>lifePage('海邊咖啡館',body,status),redirect:dockRedirect,scene:leisureArt('cafe'),hugo:neighborAvatar(0,3,harborNeighbors[0][3][2]),player:profile?fullBody(memberAvatar(profile,true)):'',resident:id=>{const [a,b]=id.split('-').map(Number);return{name:harborNeighbors[a][b][0],portrait:neighborAvatar(a,b,harborNeighbors[a][b][2])};}});}catch{return lifePage('海邊咖啡館',jobsT('unavailable','p')+'<a href="/dock/career">'+jobsT('cafe')+'</a>',503);}
+  try{return await jobsRoute(request,env,url,{key,profile,parse:dockForm,page:(body,status=200)=>lifePage('海邊咖啡館',body,status),redirect:dockRedirect,phase:islandSecretClock().phase,scene:leisureArt('cafe'),hugo:neighborAvatar(0,3,harborNeighbors[0][3][2]),player:profile?fullBody(memberAvatar(profile,true)):'',resident:id=>{const [a,b]=id.split('-').map(Number);return{name:harborNeighbors[a][b][0],portrait:neighborAvatar(a,b,harborNeighbors[a][b][2])};}});}catch{return lifePage('海邊咖啡館',jobsT('unavailable','p')+'<a href="/dock/career">'+jobsT('cafe')+'</a>',503);}
  }
+ if(path==='/living-cafe.js'&&request.method==='GET')return new Response(livingMotion.toString()+';'+livingClearRoute.toString()+';'+nomadProject.toString()+';('+livingCafeClient.toString()+')(livingMotion,nomadProject,livingClearRoute,'+JSON.stringify(cafeGeometry)+');',{headers:{'Content-Type':'application/javascript; charset=utf-8','Cache-Control':'public,max-age=300'}});
  if(path==='/world/hugo-supper'){
   const key=islanderOf(request),profile=key?await readPassportProfile(env.DB,key):null;
   return supperRoute(request,env,url,{key,profile,parse:dockForm,page:(body,status=200)=>lifePage('Hugo 的一張晚餐桌',body,status),redirect:dockRedirect,hugo:neighborAvatar(0,3,harborNeighbors[0][3][2]),player:profile?fullBody(memberAvatar(profile,true)):'',user:escapeUser});
@@ -204,7 +207,7 @@ const app={async fetch(request,env){
    const residents=nomadResidents.map(slot=>{const[d,i]=slot.id.split('-').map(Number),row=harborNeighbors[d][i];return {name:escapeUser(row[0]),portrait:fullBody(neighborAvatar(d,i,row[2]))};});
    return html(nomadLivingMarkup(portrait,residents),200,worldSceneHeaders,{title:'Nomad House | Bear Atlas',brand:''});
   }
-  if(path==='/nomad-life.js'&&request.method==='GET')return new Response(nomadProject.toString()+';'+nomadTransition.toString()+';'+nomadNpcTask.toString()+';('+nomadLivingClient.toString()+')(nomadProject,nomadTransition,nomadNpcTask);',{headers:{...headers,'Content-Type':'application/javascript; charset=utf-8','Cache-Control':'public, max-age=300'}});
+  if(path==='/nomad-life.js'&&request.method==='GET')return new Response(livingMotion.toString()+';'+nomadProject.toString()+';'+nomadTransition.toString()+';'+nomadNpcTask.toString()+';('+nomadLivingClient.toString()+')(nomadProject,nomadTransition,nomadNpcTask,livingMotion);',{headers:{...headers,'Content-Type':'application/javascript; charset=utf-8','Cache-Control':'public, max-age=300'}});
   if(path==='/world/living'&&request.method==='GET')return html(cozyLiving(),200,{}, {title:'海邊生活街｜Bear Atlas',brand:''});
   if(path==='/world/nature'&&request.method==='GET')return naturePage(islanderOf(request)?await readPassportProfile(env.DB,islanderOf(request)):null);
   if(path==='/api/organizer')return await admin(request,env);

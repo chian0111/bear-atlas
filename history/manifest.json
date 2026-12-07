@@ -1,11 +1,11 @@
 {
   "repository": "chian0111/bear-atlas",
   "mode": "connector-source-and-restorable-history",
-  "source_commit": "20dd9a36697319356b840dfa45714e92c0560d59",
+  "source_commit": "60e9ba61a996c1756974360054a3ef7fd27d50c7",
   "bundle": "sites-history.bundle",
-  "bundle_sha256": "c2c1a9c795e862eeff8d620c8fae78ba2ac1f2242115627d12bf23379798db0a",
+  "bundle_sha256": "89f972c24e88d51aaa3e55a52bf6cbaf4b2c5e09bf1f564aeb8c8413ceeb5760",
   "versions": 117,
-  "commits": 184,
+  "commits": 189,
   "restore": "git clone sites-history.bundle bear-atlas-restored",
   "note": "Original commits and version tags are inside the bundle. GitHub connector commits have separate SHAs."
 }

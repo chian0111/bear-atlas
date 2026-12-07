@@ -4688,5 +4688,109 @@
   "collection.job_incomeAction": {
     "zh-TW": "咖啡師工資",
     "en": "Barista wage"
+  },
+  "cafe.title": {
+    "zh-TW": "海邊咖啡館 · 一杯慢慢做的咖啡",
+    "en": "Seaside café · One carefully made coffee"
+  },
+  "cafe.hint": {
+    "zh-TW": "點吧台走近，再點咖啡機。Owen 今天想喝熱咖啡。",
+    "en": "Approach the counter, then use the coffee machine. Owen would like a hot coffee."
+  },
+  "cafe.counter": {
+    "zh-TW": "走到吧台",
+    "en": "Approach the counter"
+  },
+  "cafe.machine": {
+    "zh-TW": "拿杯，製作咖啡",
+    "en": "Take a cup and make coffee"
+  },
+  "cafe.table": {
+    "zh-TW": "端到 Owen 的桌上",
+    "en": "Bring it to Owen’s table"
+  },
+  "cafe.stop": {
+    "zh-TW": "暫停這次動作",
+    "en": "Stop this action"
+  },
+  "cafe.walking": {
+    "zh-TW": "沿著走道走近吧台…",
+    "en": "Walking along the aisle to the counter…"
+  },
+  "cafe.taking": {
+    "zh-TW": "伸手拿杯，放到咖啡機下…",
+    "en": "Taking the cup and placing it under the machine…"
+  },
+  "cafe.brewing": {
+    "zh-TW": "咖啡慢慢注入杯中…",
+    "en": "Coffee is filling the cup…"
+  },
+  "cafe.ready": {
+    "zh-TW": "咖啡好了。點客人桌，端過去吧。",
+    "en": "Coffee is ready. Select the guest table to carry it over."
+  },
+  "cafe.carrying": {
+    "zh-TW": "捧好杯子，走到桌邊…",
+    "en": "Carrying the cup carefully to the table…"
+  },
+  "cafe.placing": {
+    "zh-TW": "把咖啡輕輕放在桌上…",
+    "en": "Setting the coffee gently on the table…"
+  },
+  "cafe.sipping": {
+    "zh-TW": "Owen 捧起咖啡，喝了一口。",
+    "en": "Owen lifts the coffee and takes a sip."
+  },
+  "cafe.thanks": {
+    "zh-TW": "Owen：「謝謝你，這杯剛剛好。」",
+    "en": "Owen: “Thank you. This is just right.”"
+  },
+  "cafe.done": {
+    "zh-TW": "這杯已送達 · 訂單 1／3；整班完成後才發薪。",
+    "en": "Coffee delivered · Order 1/3. Wages are paid after the full shift."
+  },
+  "cafe.continue": {
+    "zh-TW": "繼續原本的其餘兩張訂單",
+    "en": "Continue the remaining two orders"
+  },
+  "cafe.stopped": {
+    "zh-TW": "動作已停止。已保存的咖啡進度保留。",
+    "en": "Action stopped. Saved coffee progress is preserved."
+  },
+  "cafe.error": {
+    "zh-TW": "連線或進度已變更。先重新同步，再繼續；不會自動重送交易。",
+    "en": "The connection or progress changed. Sync before continuing; transactions are not automatically retried."
+  },
+  "cafe.sync": {
+    "zh-TW": "重新同步已保存進度",
+    "en": "Sync saved progress"
+  },
+  "cafe.blocked": {
+    "zh-TW": "這條路暫時無法使用，可開啟簡易操作繼續。",
+    "en": "This route is unavailable. Open simple controls to continue."
+  },
+  "cafe.simple": {
+    "zh-TW": "簡易操作與工作詳情",
+    "en": "Simple controls and shift details"
+  },
+  "cafe.scene": {
+    "zh-TW": "有吧台、咖啡機和客人桌的微立體咖啡館",
+    "en": "A miniature café with a counter, coffee machine and guest table"
+  },
+  "cafe.pan": {
+    "zh-TW": "手機可左右滑動場景；下方也有相同的操作按鈕。",
+    "en": "On phones, pan the scene horizontally; equivalent controls are below."
+  },
+  "cafe.quiet": {
+    "zh-TW": "減少環境動態",
+    "en": "Reduce ambient movement"
+  },
+  "cafe.saved": {
+    "zh-TW": "正在確認已保存的訂單…",
+    "en": "Confirming saved order…"
+  },
+  "cafe.available": {
+    "zh-TW": "咖啡師：一杯咖啡的場景體驗",
+    "en": "Barista: a café scene experience"
   }
 }
