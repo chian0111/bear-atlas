@@ -951,6 +951,14 @@
       "saved_version": "appgprj_6af26b560248819190b1dc4fdcf765b2~appgver_892e24d4ef1c81919cf84728b69c0652",
       "deployment_id": "appgdep_6b162e6e34f0819184c8007c573e94e3",
       "scope": "Phase0 whole-island audit; Phase1 shared motion and first coffee only"
+    },
+    {
+      "release": "V105",
+      "status": "isolated-prototype-user-device-acceptance-pending",
+      "report": "docs/V105-ACCEPTANCE.md",
+      "branch": "feature/v105-living-street",
+      "baseline": "bf717d752bac0270de942d0b9edcf52e175de1ad",
+      "production_unchanged": true
     }
   ],
   "releases": [

@@ -1,3 +1,7 @@
+# V105 — First Living Street · isolated candidate
+
+Architecture audit; one projected solid-geometry street with existing cottage/cafe entrances, stone road, two canonical NPCs, shared movement/path guards and autonomous bench routine. Existing V104 first-coffee interaction reused. Bilingual/quiet/keyboard/narrow controls. Actual screenshots and comparison in docs/V105-VISUAL-COMPARISON.html. No production deployment; physical Safari/PWA and user acceptance pending.
+
 # V104 — World Depth, Phase 0/1
 
 Whole-island A/B/C/D audit; shared Nomad waypoint motion and projected cuboid renderer; first coffee now visibly approached, prepared, carried, placed and sipped in the existing café. Existing barista transactions/wages and player assets retained. Bilingual native fallback, cancellation, state reconciliation, quiet/narrow support. Phase2–4 and physical Safari/PWA/performance acceptance remain pending. See docs/V104-ACCEPTANCE.md.
