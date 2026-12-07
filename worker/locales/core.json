@@ -4792,5 +4792,89 @@
   "cafe.available": {
     "zh-TW": "咖啡師：一杯咖啡的場景體驗",
     "en": "Barista: a café scene experience"
+  },
+  "street.title": {
+    "zh-TW": "生活街 · 隔離原型",
+    "en": "Living Street · isolated prototype"
+  },
+  "street.intro": {
+    "zh-TW": "沿石板路走走，和 Clara、Owen 打聲招呼。這裡沿用目前的角色與咖啡館。",
+    "en": "Follow the stone path and say hello to Clara and Owen. Your existing character and café are reused."
+  },
+  "street.cafe": {
+    "zh-TW": "進咖啡館",
+    "en": "Enter the café"
+  },
+  "street.home": {
+    "zh-TW": "回自己的小屋",
+    "en": "Go to my cottage"
+  },
+  "street.clara": {
+    "zh-TW": "和 Clara 聊聊",
+    "en": "Talk with Clara"
+  },
+  "street.owen": {
+    "zh-TW": "和 Owen 聊聊",
+    "en": "Talk with Owen"
+  },
+  "street.bench": {
+    "zh-TW": "走到長椅旁",
+    "en": "Approach the bench"
+  },
+  "street.walking": {
+    "zh-TW": "沿著石板路走近…",
+    "en": "Walking along the stone path…"
+  },
+  "street.welcome": {
+    "zh-TW": "Clara：「從小屋出來，今天想先去哪裡？」",
+    "en": "Clara: “Where would you like to go after leaving home?”"
+  },
+  "street.greeting": {
+    "zh-TW": "Owen：「我正想坐一會兒。咖啡館就在前面。」",
+    "en": "Owen: “I was about to take a seat. The café is just ahead.”"
+  },
+  "street.rest": {
+    "zh-TW": "長椅旁有一小片樹蔭。想繼續走走，隨時可以。",
+    "en": "There is a little shade by the bench. Keep exploring whenever you like."
+  },
+  "street.ready": {
+    "zh-TW": "點道路移動；點門口或居民走近互動。方向鍵也能沿路走。",
+    "en": "Select the path to walk, or a doorway or resident to approach. Arrow keys also follow the path."
+  },
+  "street.stop": {
+    "zh-TW": "停止走動",
+    "en": "Stop walking"
+  },
+  "street.stopped": {
+    "zh-TW": "已停下，繼續點道路就能走。",
+    "en": "Stopped. Select the path to keep exploring."
+  },
+  "street.blocked": {
+    "zh-TW": "這段路暫時無法通過，換一個方向或稍後再試。",
+    "en": "This path is unavailable. Try another direction or try again shortly."
+  },
+  "street.quiet": {
+    "zh-TW": "減少動態",
+    "en": "Reduce motion"
+  },
+  "street.back": {
+    "zh-TW": "回原本島嶼",
+    "en": "Original island"
+  },
+  "street.scene": {
+    "zh-TW": "奶油色小屋、海邊咖啡館與石板生活街",
+    "en": "A cream cottage, seaside café and stone living street"
+  },
+  "street.note": {
+    "zh-TW": "投影立體原型：固定等距鏡頭、2.5D 角色。尚未替換正式島嶼。",
+    "en": "Projected solid-geometry prototype: fixed isometric camera and 2.5D characters. The production island is unchanged."
+  },
+  "street.tools": {
+    "zh-TW": "操作與說明",
+    "en": "Controls and details"
+  },
+  "street.pan": {
+    "zh-TW": "手機可左右滑動場景，或使用下方相同操作。",
+    "en": "On phones, pan across the scene or use the equivalent controls below."
   }
 }

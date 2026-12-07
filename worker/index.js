@@ -1,3 +1,4 @@
+import {streetMarkup,streetClient,streetPath,streetGeometry,streetWords} from './living-street.js';
 import {livingCafeClient,cafeGeometry} from './living-cafe.js';
 import {livingMotion,livingClearRoute} from './living-interaction.js';
 import {jobsRoute,jobsT} from './bear-jobs.js';
@@ -184,6 +185,8 @@ const app={async fetch(request,env){
   try{return await jobsRoute(request,env,url,{key,profile,parse:dockForm,page:(body,status=200)=>lifePage('海邊咖啡館',body,status),redirect:dockRedirect,phase:islandSecretClock().phase,scene:leisureArt('cafe'),hugo:neighborAvatar(0,3,harborNeighbors[0][3][2]),player:profile?fullBody(memberAvatar(profile,true)):'',resident:id=>{const [a,b]=id.split('-').map(Number);return{name:harborNeighbors[a][b][0],portrait:neighborAvatar(a,b,harborNeighbors[a][b][2])};}});}catch{return lifePage('海邊咖啡館',jobsT('unavailable','p')+'<a href="/dock/career">'+jobsT('cafe')+'</a>',503);}
  }
  if(path==='/living-cafe.js'&&request.method==='GET')return new Response(livingMotion.toString()+';'+livingClearRoute.toString()+';'+nomadProject.toString()+';('+livingCafeClient.toString()+')(livingMotion,nomadProject,livingClearRoute,'+JSON.stringify(cafeGeometry)+');',{headers:{'Content-Type':'application/javascript; charset=utf-8','Cache-Control':'public,max-age=300'}});
+ if(path==='/living-street.js'&&request.method==='GET')return new Response(livingMotion.toString()+';'+livingClearRoute.toString()+';'+streetPath.toString()+';'+nomadProject.toString()+';('+streetClient.toString()+')(livingMotion,livingClearRoute,streetPath,nomadProject,'+JSON.stringify(streetGeometry)+','+JSON.stringify(streetWords)+');',{headers:{'Content-Type':'application/javascript; charset=utf-8','Cache-Control':'no-store'}});
+ if(path==='/world/living-street'){if(request.method!=='GET')return new Response('Method not allowed',{status:405});const key=islanderOf(request),profile=key?await readPassportProfile(env.DB,key):null;return lifePage('生活街',streetMarkup(fullBody(memberAvatar(profile||{bear:'rabbit',outfit:'picnic'},true)),neighborAvatar(0,0,harborNeighbors[0][0][2]),neighborAvatar(0,1,harborNeighbors[0][1][2]),islandSecretClock().phase));}
  if(path==='/world/hugo-supper'){
   const key=islanderOf(request),profile=key?await readPassportProfile(env.DB,key):null;
   return supperRoute(request,env,url,{key,profile,parse:dockForm,page:(body,status=200)=>lifePage('Hugo 的一張晚餐桌',body,status),redirect:dockRedirect,hugo:neighborAvatar(0,3,harborNeighbors[0][3][2]),player:profile?fullBody(memberAvatar(profile,true)):'',user:escapeUser});
